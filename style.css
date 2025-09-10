@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0b1320;color:#e8eefc;font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:14px}
+header{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.logo{width:40px;height:40px;border-radius:8px;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+h1{font-size:1.25rem;margin:0}
+#game{display:block;width:100%;height:auto;border-radius:14px;background:radial-gradient(1000px 600px at 50% 50%, #102040 0%, #0b1320 70%);border:1px solid rgba(255,255,255,.08);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hud{display:flex;gap:12px;align-items:center;margin-top:8px;color:#b7c6ef;flex-wrap:wrap;font-size:.95rem}
+.help{opacity:.9}

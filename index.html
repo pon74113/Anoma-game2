@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anoma Game by CatyCat — Shrimp vs. Zombies</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="logo" src="assets/logo.jpg" alt="Anoma logo"/>
+      <h1>Anoma Game by CatyCat</h1>
+    </header>
+
+    <canvas id="game" width="960" height="540"></canvas>
+
+    <div class="hud">
+      <div>Score: <span id="score">0</span></div>
+      <div>HP: <span id="hp">200</span></div>
+      <div>Wave: <span id="wave">1</span></div>
+      <div>Kills: <span id="kills">0</span></div>
+      <div>Weapon: <span id="weapon">BLASTER</span></div>
+      <div>DMG: <span id="stat-dmg">2</span></div>
+      <div>ROF: <span id="stat-rof">7/s</span></div>
+      <div>MSHOT: <span id="stat-multi">1</span></div>
+      <div>PIERCE: <span id="stat-pierce">0</span></div>
+      <div class="help">ปุ่ม: WASD เดิน • เม้าส์เล็ง+ยิง (คลิกค้าง) • Space ยิง • R เริ่มใหม่</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
